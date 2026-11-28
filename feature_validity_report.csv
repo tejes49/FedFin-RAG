@@ -1,0 +1,98 @@
+item,transaction_type,metric,value,note
+rows,CASH_IN,n_rows,1399284,
+sender_balance_change,CASH_IN,pct_change_equals_minus_amount,0.0,
+sender_balance_change,CASH_IN,pct_change_equals_plus_amount,92.0905,
+sender_balance_change,CASH_IN,pct_change_equals_zero,0.0024,
+receiver_balance_change,CASH_IN,pct_change_equals_minus_amount,63.8648,
+receiver_balance_change,CASH_IN,pct_change_equals_plus_amount,0.0,
+receiver_balance_change,CASH_IN,pct_change_equals_zero,11.4348,
+sender_sign_convention,CASH_IN,configured_match_pct,92.0905,configured sign = +1
+sender_sign_convention,CASH_IN,status,OK,REVIEW = the opposite sign matches more rows; adjust config.ORIG_EXPECTED_SIGN
+receiver_sign_convention,CASH_IN,configured_match_pct,63.8648,configured sign = -1
+receiver_sign_convention,CASH_IN,status,OK,REVIEW = the opposite sign matches more rows; adjust config.DEST_EXPECTED_SIGN
+receiver_balances_both_zero,CASH_IN,pct_rows,11.4348,receiver balance information absent/zero (e.g. merchant accounts)
+orig_balance_error,CASH_IN,pct_exactly_zero,99.9976,
+dest_balance_error,CASH_IN,pct_exactly_zero,73.7548,
+orig_balance_error,CASH_IN,fraud_rate_pct_when_error_nonzero,0.0,descriptive only
+orig_balance_error,CASH_IN,fraud_rate_pct_when_error_zero,0.0,descriptive only
+dest_balance_error,CASH_IN,fraud_rate_pct_when_error_nonzero,0.0,descriptive only
+dest_balance_error,CASH_IN,fraud_rate_pct_when_error_zero,0.0,descriptive only
+rows,CASH_OUT,n_rows,2237500,
+sender_balance_change,CASH_OUT,pct_change_equals_minus_amount,11.0463,
+sender_balance_change,CASH_OUT,pct_change_equals_plus_amount,0.0008,
+sender_balance_change,CASH_OUT,pct_change_equals_zero,45.8459,
+receiver_balance_change,CASH_OUT,pct_change_equals_minus_amount,0.0007,
+receiver_balance_change,CASH_OUT,pct_change_equals_plus_amount,80.1777,
+receiver_balance_change,CASH_OUT,pct_change_equals_zero,0.0723,
+sender_sign_convention,CASH_OUT,configured_match_pct,11.0463,configured sign = -1
+sender_sign_convention,CASH_OUT,status,OK,REVIEW = the opposite sign matches more rows; adjust config.ORIG_EXPECTED_SIGN
+receiver_sign_convention,CASH_OUT,configured_match_pct,80.1777,configured sign = +1
+receiver_sign_convention,CASH_OUT,status,OK,REVIEW = the opposite sign matches more rows; adjust config.DEST_EXPECTED_SIGN
+receiver_balances_both_zero,CASH_OUT,pct_rows,0.0719,receiver balance information absent/zero (e.g. merchant accounts)
+orig_balance_error,CASH_OUT,pct_exactly_zero,11.4582,
+dest_balance_error,CASH_OUT,pct_exactly_zero,90.5403,
+orig_balance_error,CASH_OUT,fraud_rate_pct_when_error_nonzero,0.0012,descriptive only
+orig_balance_error,CASH_OUT,fraud_rate_pct_when_error_zero,1.5961,descriptive only
+dest_balance_error,CASH_OUT,fraud_rate_pct_when_error_nonzero,0.0671,descriptive only
+dest_balance_error,CASH_OUT,fraud_rate_pct_when_error_zero,0.1962,descriptive only
+rows,DEBIT,n_rows,41432,
+sender_balance_change,DEBIT,pct_change_equals_minus_amount,70.209,
+sender_balance_change,DEBIT,pct_change_equals_plus_amount,0.0,
+sender_balance_change,DEBIT,pct_change_equals_zero,14.8629,
+receiver_balance_change,DEBIT,pct_change_equals_minus_amount,0.0,
+receiver_balance_change,DEBIT,pct_change_equals_plus_amount,80.0685,
+receiver_balance_change,DEBIT,pct_change_equals_zero,0.0,
+sender_sign_convention,DEBIT,configured_match_pct,70.209,configured sign = -1
+sender_sign_convention,DEBIT,status,OK,REVIEW = the opposite sign matches more rows; adjust config.ORIG_EXPECTED_SIGN
+receiver_sign_convention,DEBIT,configured_match_pct,80.0685,configured sign = +1
+receiver_sign_convention,DEBIT,status,OK,REVIEW = the opposite sign matches more rows; adjust config.DEST_EXPECTED_SIGN
+receiver_balances_both_zero,DEBIT,pct_rows,0.0,receiver balance information absent/zero (e.g. merchant accounts)
+orig_balance_error,DEBIT,pct_exactly_zero,71.5534,
+dest_balance_error,DEBIT,pct_exactly_zero,91.6852,
+orig_balance_error,DEBIT,fraud_rate_pct_when_error_nonzero,0.0,descriptive only
+orig_balance_error,DEBIT,fraud_rate_pct_when_error_zero,0.0,descriptive only
+dest_balance_error,DEBIT,fraud_rate_pct_when_error_nonzero,0.0,descriptive only
+dest_balance_error,DEBIT,fraud_rate_pct_when_error_zero,0.0,descriptive only
+rows,PAYMENT,n_rows,2151495,
+sender_balance_change,PAYMENT,pct_change_equals_minus_amount,46.2833,
+sender_balance_change,PAYMENT,pct_change_equals_plus_amount,0.0,
+sender_balance_change,PAYMENT,pct_change_equals_zero,35.9864,
+receiver_balance_change,PAYMENT,pct_change_equals_minus_amount,0.0,
+receiver_balance_change,PAYMENT,pct_change_equals_plus_amount,0.0,
+receiver_balance_change,PAYMENT,pct_change_equals_zero,100.0,
+sender_sign_convention,PAYMENT,configured_match_pct,46.2833,configured sign = -1
+sender_sign_convention,PAYMENT,status,OK,REVIEW = the opposite sign matches more rows; adjust config.ORIG_EXPECTED_SIGN
+receiver_sign_convention,PAYMENT,configured_match_pct,0.0,configured sign = +1
+receiver_sign_convention,PAYMENT,status,OK,REVIEW = the opposite sign matches more rows; adjust config.DEST_EXPECTED_SIGN
+receiver_balances_both_zero,PAYMENT,pct_rows,100.0,receiver balance information absent/zero (e.g. merchant accounts)
+orig_balance_error,PAYMENT,pct_exactly_zero,48.8205,
+dest_balance_error,PAYMENT,pct_exactly_zero,0.0,
+orig_balance_error,PAYMENT,fraud_rate_pct_when_error_nonzero,0.0,descriptive only
+orig_balance_error,PAYMENT,fraud_rate_pct_when_error_zero,0.0,descriptive only
+dest_balance_error,PAYMENT,fraud_rate_pct_when_error_nonzero,0.0,descriptive only
+dest_balance_error,PAYMENT,fraud_rate_pct_when_error_zero,,descriptive only
+rows,TRANSFER,n_rows,532909,
+sender_balance_change,TRANSFER,pct_change_equals_minus_amount,4.5338,
+sender_balance_change,TRANSFER,pct_change_equals_plus_amount,0.0,
+sender_balance_change,TRANSFER,pct_change_equals_zero,53.0672,
+receiver_balance_change,TRANSFER,pct_change_equals_minus_amount,0.0,
+receiver_balance_change,TRANSFER,pct_change_equals_plus_amount,77.5665,
+receiver_balance_change,TRANSFER,pct_change_equals_zero,0.7832,
+sender_sign_convention,TRANSFER,configured_match_pct,4.5338,configured sign = -1
+sender_sign_convention,TRANSFER,status,OK,REVIEW = the opposite sign matches more rows; adjust config.ORIG_EXPECTED_SIGN
+receiver_sign_convention,TRANSFER,configured_match_pct,77.5665,configured sign = +1
+receiver_sign_convention,TRANSFER,status,OK,REVIEW = the opposite sign matches more rows; adjust config.DEST_EXPECTED_SIGN
+receiver_balances_both_zero,TRANSFER,pct_rows,0.7832,receiver balance information absent/zero (e.g. merchant accounts)
+orig_balance_error,TRANSFER,pct_exactly_zero,4.7625,
+dest_balance_error,TRANSFER,pct_exactly_zero,89.1045,
+orig_balance_error,TRANSFER,fraud_rate_pct_when_error_nonzero,0.0041,descriptive only
+orig_balance_error,TRANSFER,fraud_rate_pct_when_error_zero,16.0599,descriptive only
+dest_balance_error,TRANSFER,fraud_rate_pct_when_error_nonzero,7.051,descriptive only
+dest_balance_error,TRANSFER,fraud_rate_pct_when_error_zero,0.0006,descriptive only
+destination_is_merchant_M_prefix,ALL,pct_rows,33.8146,analysis only; nameDest is excluded from model inputs
+destination_is_merchant_M_prefix,ALL,pct_with_both_dest_balances_zero,100.0,explains why dest_balance_error is uninformative for merchants
+redundancy,ALL,"pearson(amount, amount_log1p)",0.38726,monotone transform: raw amount excluded from model inputs to avoid duplication
+redundancy,ALL,"pearson(orig_balance_change, orig_balance_error)",-0.063908,"error = change -/+ amount, so these are linearly related; harmless for trees, can add collinearity for linear models"
+redundancy,ALL,"pearson(dest_balance_change, dest_balance_error)",0.66425,same remark as above
+leakage_note,ALL,uses_label,False,All engineered features are computed from transaction fields only
+simulator_note,ALL,caveat,see README,PaySim is synthetic: balance-consistency features may separate fraud unrealistically well; report this limitation when interpreting results
